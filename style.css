@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.hero {
+  background: #1f2933;
+  color: white;
+  padding: 80px 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.services, .projects {
+  padding: 50px 20px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  padding: 20px;
+}
